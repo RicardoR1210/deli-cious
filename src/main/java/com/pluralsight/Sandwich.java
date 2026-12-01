@@ -11,8 +11,8 @@ public class Sandwich extends Menu{
     private boolean toasted;
 
 
-    public Sandwich(String name, BigDecimal price,String Bread ,int size, boolean toasted) {
-        super(name, price);
+    public Sandwich(String name ,String Bread ,int size, boolean toasted) {
+        super(name);
         this.bread = Bread;
         this.size = size;
         this.toppings = new ArrayList<>();
