@@ -1,27 +1,25 @@
 package com.pluralsight;
 
-import java.math.BigDecimal;
 
 public class Topping {
     private String name;
-    private BigDecimal price;
     private String category;
+    private String type;
 
-    public Topping(String name, BigDecimal price, String category) {
+    public Topping(String name, String category, String type) {
         this.name = name;
-        this.price = price;
         this.category = category;
+        this.type = type;
     }
 
     public String getName() {
         return name;
     }
 
-    public BigDecimal getPrice() {
-        return price;
-    }
-
     public String getCategory() {
         return category;
+    }
+    public String getType() {
+        return type;
     }
 }

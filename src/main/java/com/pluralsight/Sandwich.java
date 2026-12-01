@@ -11,7 +11,7 @@ public class Sandwich extends MenuItem {
     private boolean toasted;
 
 
-    public Sandwich(String name ,String bread ,int size, boolean toasted) {
+    public Sandwich(String name, String bread, int size, boolean toasted) {
         super(name);
         this.bread = bread;
         this.size = size;
@@ -34,22 +34,64 @@ public class Sandwich extends MenuItem {
     public boolean isToasted() {
         return toasted;
     }
+
     public void addTopping(Topping topping) {
         toppings.add(topping);
     }
 
     @Override
     public BigDecimal getPrice() {
-        switch (size){
+        BigDecimal price = BigDecimal.ZERO;
+        switch (size) {
             case 4:
-                return new BigDecimal("5.50");
+                price =new BigDecimal("5.50");
+                break;
             case 8:
-                return new BigDecimal("7.00");
+                price =new BigDecimal("7.00");
+                break;
             case 12:
-                return new BigDecimal("8.50");
+                price = new BigDecimal("8.50");
+                break;
 
-            default: System.out.println("Invalid sandwich size");
+            default:
+                System.out.println("Invalid sandwich size");
         }
+        BigDecimal totalPrice = BigDecimal.ZERO;
+        for (Topping topping : toppings) {
+            BigDecimal toppingPrice = BigDecimal.ZERO;
+            if (topping.getCategory().equals("Premium")) {
+                if (topping.getType().equals("Meat")) {
+                    switch (size) {
+                        case 4:
+                            toppingPrice = new BigDecimal("1.00");
+                            break;
+                        case 8:
+                            toppingPrice = new BigDecimal("2.00");
+                            break;
+                        case 12:
+                            toppingPrice = new BigDecimal("3.00");
+                            break;
+                    }
+                    totalPrice = totalPrice.add(toppingPrice);
+                } else if (topping.getType().equals("Cheese")) {
+                    switch (size) {
+                        case 4:
+                            toppingPrice = new BigDecimal(".75");
+                            break;
+                        case 8:
+                            toppingPrice = new BigDecimal("1.50");
+                            break;
+                        case 12:
+                            toppingPrice = new BigDecimal("2.25");
+                            break;
 
+                    }
+                    totalPrice = totalPrice.add(toppingPrice);
+
+                }
+            }
+
+        }
+        return totalPrice.add(price);
     }
 }
