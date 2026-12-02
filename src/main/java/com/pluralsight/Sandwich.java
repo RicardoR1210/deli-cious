@@ -41,57 +41,84 @@ public class Sandwich extends MenuItem {
 
     @Override
     public BigDecimal getPrice() {
-        BigDecimal price = BigDecimal.ZERO;
+        BigDecimal price = getBasePrice();
+        BigDecimal totalPrice = BigDecimal.ZERO;
+
+        for (Topping topping : toppings) {
+            totalPrice = totalPrice.add(getToppingPrice(topping));
+        }
+
+        return price.add(totalPrice);
+    }
+
+
+    private BigDecimal getBasePrice() {
         switch (size) {
             case 4:
-                price =new BigDecimal("5.50");
-                break;
+                return new BigDecimal("5.50");
             case 8:
-                price =new BigDecimal("7.00");
-                break;
+                return new BigDecimal("7.00");
             case 12:
-                price = new BigDecimal("8.50");
-                break;
-
+                return new BigDecimal("8.50");
             default:
-                System.out.println("Invalid sandwich size");
+                throw new IllegalArgumentException("Invalid sandwich size");
         }
-        BigDecimal totalPrice = BigDecimal.ZERO;
-        for (Topping topping : toppings) {
-            BigDecimal toppingPrice = BigDecimal.ZERO;
-            if (topping.getCategory().equals("Premium")) {
-                if (topping.getType().equals("Meat")) {
-                    switch (size) {
-                        case 4:
-                            toppingPrice = new BigDecimal("1.00");
-                            break;
-                        case 8:
-                            toppingPrice = new BigDecimal("2.00");
-                            break;
-                        case 12:
-                            toppingPrice = new BigDecimal("3.00");
-                            break;
-                    }
-                    totalPrice = totalPrice.add(toppingPrice);
-                } else if (topping.getType().equals("Cheese")) {
-                    switch (size) {
-                        case 4:
-                            toppingPrice = new BigDecimal(".75");
-                            break;
-                        case 8:
-                            toppingPrice = new BigDecimal("1.50");
-                            break;
-                        case 12:
-                            toppingPrice = new BigDecimal("2.25");
-                            break;
-
-                    }
-                    totalPrice = totalPrice.add(toppingPrice);
-
-                }
+    }
+    private BigDecimal getToppingPrice(Topping topping) {
+        if (topping.getCategory().equals("Premium")) {
+            if (topping.getType().equals("Meat")) {
+                return getMeatPrice(topping.isExtra());
+            } else if (topping.getType().equals("Cheese")) {
+                return getCheesePrice(topping.isExtra());
             }
-
         }
-        return totalPrice.add(price);
+
+        return BigDecimal.ZERO;
+    }
+    private BigDecimal getMeatPrice(boolean extra) {
+        if (extra) {
+            switch (size) {
+                case 4:
+                    return new BigDecimal("0.50");
+                case 8:
+                    return new BigDecimal("1.00");
+                case 12:
+                    return new BigDecimal("1.50");
+            }
+        } else {
+            switch (size) {
+                case 4:
+                    return new BigDecimal("1.00");
+                case 8:
+                    return new BigDecimal("2.00");
+                case 12:
+                    return new BigDecimal("3.00");
+            }
+        }
+
+        return BigDecimal.ZERO;
+    }
+    private BigDecimal getCheesePrice(boolean extra) {
+        if (extra) {
+            switch (size) {
+                case 4:
+                    return new BigDecimal("0.30");
+                case 8:
+                    return new BigDecimal("0.60");
+                case 12:
+                    return new BigDecimal("0.90");
+            }
+        } else {
+            switch (size) {
+                case 4:
+                    return new BigDecimal("0.75");
+                case 8:
+                    return new BigDecimal("1.50");
+                case 12:
+                    return new BigDecimal("2.25");
+            }
+        }
+
+        return BigDecimal.ZERO;
     }
 }
