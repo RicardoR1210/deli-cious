@@ -22,6 +22,15 @@ public class Drink extends MenuItem{
 
     @Override
     public BigDecimal getPrice() {
-        return null;
+        switch (size) {
+            case 16:
+                return new BigDecimal("2.00");
+            case 24:
+                return new BigDecimal("2.50");
+            case 32:
+                return new BigDecimal("3.00");
+            default:
+                throw new IllegalArgumentException("Invalid drink size");
+        }
     }
 }
