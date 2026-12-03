@@ -121,4 +121,33 @@ public class Sandwich extends MenuItem {
 
         return BigDecimal.ZERO;
     }
+
+    @Override
+    public String toString() {
+
+            StringBuilder details = new StringBuilder();
+
+            details.append("  Size: ").append(size).append(" inches\n");
+            details.append("  Bread: ").append(bread).append("\n");
+
+            if (toasted) {
+                details.append("  Toasted: Yes\n");
+            } else {
+                details.append("  Toasted: No\n");
+            }
+
+            details.append("  Toppings:\n");
+
+            for (Topping topping : toppings) {
+                details.append("    ").append(topping.getName());
+
+                if (topping.isExtra()) {
+                    details.append(" (Extra)");
+                }
+
+                details.append("\n");
+            }
+
+            return details.toString();
+        }
 }

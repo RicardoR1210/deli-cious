@@ -23,14 +23,20 @@ public class Drink extends MenuItem{
     @Override
     public BigDecimal getPrice() {
         switch (size) {
-            case 16:
+            case 12:
                 return new BigDecimal("2.00");
-            case 24:
+            case 16:
                 return new BigDecimal("2.50");
-            case 32:
+            case 22:
                 return new BigDecimal("3.00");
             default:
                 throw new IllegalArgumentException("Invalid drink size");
         }
+    }
+
+    @Override
+    public String toString() {
+        return "  Size: " + size + " oz\n" +
+                "  Flavor: " + flavor;
     }
 }

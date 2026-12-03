@@ -3,19 +3,24 @@ package com.pluralsight;
 import java.math.BigDecimal;
 
 public class Chips extends MenuItem {
-    private String flavor;
+    private String type;
 
-    public Chips(String name, String flavor) {
+    public Chips(String name, String type) {
         super(name);
-        this.flavor = flavor;
+        this.type = type;
     }
 
-    public String getFlavor() {
-        return flavor;
+    public String getType() {
+        return type;
     }
 
     @Override
     public BigDecimal getPrice() {
         return new BigDecimal("1.50");
+    }
+
+    @Override
+    public String toString() {
+        return " Type: " + type;
     }
 }
