@@ -31,9 +31,10 @@ public class Receipt {
             receipt.append("-$");
             receipt.append(item.getPrice());
             receipt.append("\n");
-        }
-        receipt.append(order.getTotalPrice());
 
+            receipt.append(item.toString()).append("\n");
+        }
+        receipt.append("Total: $").append(order.getTotalPrice());
         return receipt.toString();
     }
     public String getFileName(){

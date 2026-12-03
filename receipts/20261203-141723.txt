@@ -1,0 +1,17 @@
+===== DELI-cious =====
+03/12/2026 14:17:23
+Sandwich-$10.50
+  Size: 8 inches
+  Bread: White
+  Toasted: Yes
+  Toppings:
+    Turkey
+    Cheddar
+    Lettuce
+
+Soda-$3.00
+  Size: 22 oz
+  Flavor: Coke
+Chips-$1.50
+ Type: Doritos
+Total: $15.00
