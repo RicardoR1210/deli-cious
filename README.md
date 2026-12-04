@@ -93,7 +93,7 @@ The UML class diagram represents the structure of the
 application and the relationships between its classes
 and interface.
 
-![UML Class Diagram](images/uml-diagram.png)
+![UML Class Diagram](images/Deli-cious.png)
 
 ## Interesting Piece of Code
 
