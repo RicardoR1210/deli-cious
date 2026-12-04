@@ -160,8 +160,6 @@ pricing logic into smaller methods.
 
 Another challenge was avoiding duplicate code when
 creating the different topping selection menus.
-I solved this by creating reusable methods that
-accept different parameters.
 
 I also gained more experience using interfaces,
 inheritance, polymorphism, and file handling.
