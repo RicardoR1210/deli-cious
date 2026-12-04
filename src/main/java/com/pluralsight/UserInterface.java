@@ -129,7 +129,7 @@ public class UserInterface {
             }
         }
     }
-    public String selectBread(){
+    private String selectBread(){
         while (true) {
             System.out.println("===== Select Bread =====");
             System.out.println("1. White");
@@ -153,7 +153,7 @@ public class UserInterface {
             }
         }
     }
-    public boolean selectToasted(){
+    private boolean selectToasted(){
         while (true) {
             System.out.println("===== Select Toasted =====");
             System.out.println("1. Yes");
@@ -293,6 +293,13 @@ public class UserInterface {
 
         sandwich.addTopping(
                 new Topping(toppingName, "Regular", type, false));
+        System.out.print("Would you like extra " + toppingName + "? (Y/N): ");
+        String extra = scanner.nextLine();
+
+        if (extra.equalsIgnoreCase("Y")) {
+            sandwich.addTopping(
+                    new Topping(toppingName, "Regular", type, true));
+        }
 
         System.out.println(toppingName + " successfully added!");
     }

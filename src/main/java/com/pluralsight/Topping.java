@@ -27,4 +27,20 @@ public class Topping {
     public boolean isExtra() {
         return extra;
     }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public void setCategory(String category) {
+        this.category = category;
+    }
+
+    public void setType(String type) {
+        this.type = type;
+    }
+
+    public void setExtra(boolean extra) {
+        this.extra = extra;
+    }
 }
