@@ -1,0 +1,15 @@
+===== DELI-cious =====
+04/12/2026 00:29:50
+Sandwich-$6.50
+  Size: 4 inches
+  Bread: White
+  Toasted: Yes
+  Toppings:
+    Steak
+
+Drink-$2.00
+  Size: 12 oz
+  Flavor: coke
+Chip-$1.50
+ Type: Lays
+Total: $10.00

@@ -1,0 +1,23 @@
+===== DELI-cious =====
+03/12/2026 23:55:34
+Sandwich-$7.25
+  Size: 4 inches
+  Bread: Wheat
+  Toasted: No
+  Toppings:
+    Ham
+    Swiss
+    Lettuce
+
+Sandwich-$16.15
+  Size: 12 inches
+  Bread: Rye
+  Toasted: Yes
+  Toppings:
+    Chicken
+    Chicken (Extra)
+    Provolone
+    Provolone (Extra)
+    Tomatoes
+
+Total: $23.40

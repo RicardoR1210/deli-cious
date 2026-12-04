@@ -1,0 +1,12 @@
+===== DELI-cious =====
+04/12/2026 00:37:01
+Sandwich-$13.75
+  Size: 12 inches
+  Bread: Wrap
+  Toasted: No
+  Toppings:
+    Salami
+    American
+    Italian
+
+Total: $13.75

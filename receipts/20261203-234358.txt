@@ -1,0 +1,15 @@
+===== DELI-cious =====
+03/12/2026 23:43:58
+Sandwich-$12.10
+  Size: 8 inches
+  Bread: White
+  Toasted: Yes
+  Toppings:
+    Steak
+    Steak (Extra)
+    Cheddar
+    Cheddar (Extra)
+    Lettuce
+    Mayo
+
+Total: $12.10

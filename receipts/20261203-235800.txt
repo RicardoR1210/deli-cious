@@ -1,0 +1,8 @@
+===== DELI-cious =====
+03/12/2026 23:58:00
+Drink-$3.00
+  Size: 22 oz
+  Flavor: Coke
+Chip-$1.50
+ Type: Lays
+Total: $4.50
