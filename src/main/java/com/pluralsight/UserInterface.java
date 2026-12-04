@@ -99,7 +99,6 @@ public class UserInterface {
         System.out.println("Drink successfully added to order!");
     }
     private void addChips(){
-        boolean running = true;
             System.out.println("===== Add Chip =====");
             System.out.println("All Chips $1.50");
             System.out.println("Enter chip type");
