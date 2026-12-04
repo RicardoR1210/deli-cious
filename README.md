@@ -219,4 +219,3 @@ Ricardo Rios
 
 Aspiring Software Developer | Year Up United
 
-[GitHub](https://github.com/RicardoR1210)
