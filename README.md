@@ -33,38 +33,6 @@ their orders, and receive a receipt after checking out.
 - GitHub
 - Lucidchart
 
-## Object-Oriented Programming
-
-This project uses several object-oriented programming
-concepts to organize the application.
-
-### Encapsulation
-
-Private variables and public methods are used to manage
-access to object information.
-
-### Inheritance
-
-The Sandwich, Drink, and Chip classes inherit from the
-abstract MenuItem class.
-
-### Polymorphism
-
-Different menu items are stored in a single list of
-MenuItem objects. Each item has its own implementation
-of the getPrice() and toString() methods.
-
-### Interfaces
-
-The PricedItem interface provides a common getPrice()
-method. Both MenuItem and Order implement this interface,
-allowing different objects to share the same pricing
-contract.
-
-### Abstraction
-
-The abstract MenuItem class provides a common structure
-for the different products available in the sandwich shop.
 
 ## Class Structure
 
