@@ -1,8 +1,7 @@
 package com.pluralsight;
 
-import java.math.BigDecimal;
 
-public abstract class MenuItem {
+public abstract class MenuItem implements PricedItem {
     private String name;
 
     public MenuItem(String name) {
@@ -11,5 +10,4 @@ public abstract class MenuItem {
     public String getName() {
         return name;
     }
-    public abstract BigDecimal getPrice();
 }
