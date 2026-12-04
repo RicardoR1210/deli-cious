@@ -11,6 +11,14 @@ public class Sandwich extends MenuItem {
     private boolean toasted;
 
 
+    public Sandwich(String bread, int size, boolean toasted) {
+        super("Sandwich");
+        this.bread = bread;
+        this.size = size;
+        this.toppings = new ArrayList<>();
+        this.toasted = toasted;
+    }
+
     public Sandwich(String name, String bread, int size, boolean toasted) {
         super(name);
         this.bread = bread;
@@ -36,7 +44,7 @@ public class Sandwich extends MenuItem {
     }
 
     public void addTopping(Topping topping) {
-        toppings.add(topping);
+        this.toppings.add(topping);
     }
 
     @Override
