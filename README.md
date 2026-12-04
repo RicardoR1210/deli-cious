@@ -7,11 +7,6 @@ for a sandwich shop. The application allows customers to
 create customized sandwiches, add drinks and chips to
 their orders, and receive a receipt after checking out.
 
-This project is my second capstone for the Year Up United
-Software Development program. It demonstrates my
-understanding of object-oriented programming, inheritance,
-polymorphism, interfaces, and file handling in Java.
-
 ## Features
 
 - Create new customer orders
