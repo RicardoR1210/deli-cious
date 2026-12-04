@@ -379,6 +379,8 @@ public class UserInterface {
 
             for (MenuItem item : order.getItems()){
                 System.out.println(item.getName() + " - $" + item.getPrice());
+                System.out.println(item);
+
             }
             System.out.println("Total: $" + order.getTotalPrice());
             System.out.println(" ");
